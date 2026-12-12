@@ -10,7 +10,7 @@
 
 <a href="https://discord.com/users/1138159340923125863">
   <img
-    src="https://lanyard.cnrad.dev/api/1138159340923125863?theme=dark&hideBadges=false&hideTag=true&cache=0&idleMessage=AFK..."
+    src="https://discord-activity-card.vercel.app/api/status/1138159340923125863?bg=000000&amp;border=27272a&amp;title=ffffff&amp;name_color=ffffff&amp;text=a1a1aa&amp;bar_bg=27272a&amp;bar_fg=ffffff&amp;profile=true&amp;decoration=true&amp;small_image=true&amp;name_type=display"
     alt="Kuldeep's Discord Presence"
   />
 </a>
